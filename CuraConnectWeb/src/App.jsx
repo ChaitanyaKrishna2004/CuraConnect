@@ -1,0 +1,16 @@
+import { Routes, Route } from "react-router";
+import MainLayout from "./layouts/MainLayout";
+import Home from "./pages/Home";
+import "../src/App.css"
+
+const App = () => {
+  return (
+    <Routes>
+      <Route element={<MainLayout />}>
+        <Route path="/" element={<Home />} />
+      </Route>
+    </Routes>
+  )
+}
+
+export default App
